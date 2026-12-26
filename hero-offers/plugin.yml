@@ -1,5 +1,5 @@
 name: EnthusiaHeroOffers
 main: net.enthusia.hero.HeroOffers
-version: 1.0.0
+version: 1.0.1
 api-version: '26.3'
 description: Refresh open villager trades after Hero of the Village changes.
