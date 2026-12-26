@@ -13,6 +13,9 @@ import net.minecraft.world.item.trading.*;
 
 public class SchedulerTest {
   public static void main(String[] args) throws Exception {
+    if (!HeroOffers.supports("26.3") || !HeroOffers.supports("26.4.1")
+        || HeroOffers.supports("26.4") || HeroOffers.supports("26.4.10")
+        || HeroOffers.supports("26.5")) throw new AssertionError("Unexpected runtime support");
     SharedConstants.tryDetectVersion();
     Bootstrap.bootStrap();
     var config = new GlobalConfiguration();
